@@ -1,2 +1,7 @@
 "Hello Git!" 
+<<<<<<< HEAD
 "Critical bug fixed" 
+=======
+"Login feature added" 
+"Unfinished work on login UI" 
+>>>>>>> feature-login
